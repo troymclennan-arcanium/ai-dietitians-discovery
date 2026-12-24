@@ -9,6 +9,7 @@ import Audiences from '../components/Audiences.jsx';
 import Conversation from '../components/Conversation.jsx';
 import Origin from '../components/Origin.jsx';
 import Versions from '../components/Versions.jsx';
+import NameCards from '../components/NameCards.jsx';
 
 const chapters = [
   { id: 'top', label: 'Start' },
@@ -177,12 +178,18 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
 
       <h3 class="sub" style="margin-top:84px">{N.directions.head}</h3>
       <p class="small" style="margin-top:10px">{N.directions.lead}</p>
+
+      <h4 class="grp">{N.directions.rooted.head}</h4>
       <div class="dirs">
-        {N.directions.items.map((d) => (
+        {N.directions.rooted.items.map((d) => (
           <div class="dir"><span class="prov">Provisional</span><h3>{d.k}</h3><span class="sy">{d.say}</span><p>{d.v}</p></div>
         ))}
       </div>
-      <p class="dnote">Both are still being explored, and neither has been checked for availability. Nothing here is a recommendation.</p>
+
+      <h4 class="grp">{N.directions.concepts.head}</h4>
+      <p class="small" style="margin-bottom:18px">{N.directions.concepts.lead}</p>
+      <NameCards client:visible items={N.directions.concepts.items} />
+      <p class="dnote">All eight are provisional and none has been checked for availability. Nothing here is a recommendation.</p>
     </div>
   </section>
 

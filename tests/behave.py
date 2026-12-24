@@ -38,6 +38,18 @@ async def main():
         g = await pg.evaluate("document.querySelector('.origin .gk').getAttribute('aria-label')"); ok("origin: greek word present", g == "δίαιτα", g)
         # 6 provisional labels on both directions
         pv = await pg.evaluate("[...document.querySelectorAll('.dir')].map(d=>d.textContent.includes('Provisional'))"); ok("both directions labelled provisional", pv == [True, True], str(pv))
+        # 9 the open path of names: eight present, six cards fold to a grid and open one at a time
+        await pg.evaluate("document.querySelector('.ncards').scrollIntoView({block:'center'})"); await pg.wait_for_timeout(1400)
+        names = await pg.evaluate("[...document.querySelectorAll('.dir h3, .ncard .nm')].map(e=>e.textContent.trim())")
+        ok("eight names on the open path, in order", names == ["DIAITA","DAITA","CLAIRE","NAITURE","CAIRE","DAILA","CAILA","AIDEN"], str(names))
+        o0 = await pg.evaluate("document.querySelectorAll('.ncard.on').length"); ok("cards fold to a tidy grid once loaded", o0 == 0, f"{o0} open")
+        await pg.click(".ncard:nth-child(4) button"); await pg.wait_for_timeout(700)
+        o1 = await pg.evaluate("[...document.querySelectorAll('.ncard')].map(c=>c.classList.contains('on'))"); tx = await pg.inner_text(".ncard.on .nx")
+        ok("tap opens that card with its meaning", o1.count(True) == 1 and o1[3] and "Dietitians and Artificial Intelligence in the Loop" in tx, tx[:60].replace("\n", " "))
+        await pg.click(".ncard:nth-child(2) button"); await pg.wait_for_timeout(700); o2 = await pg.evaluate("[...document.querySelectorAll('.ncard')].map(c=>c.classList.contains('on'))")
+        ok("opening another closes the first", o2.count(True) == 1 and o2[1], str(o2))
+        await pg.click(".ncard:nth-child(2) button"); await pg.wait_for_timeout(700); ok("tap again closes it", await pg.evaluate("document.querySelectorAll('.ncard.on').length") == 0)
+        pv = await pg.evaluate("document.querySelector('.dnote').textContent"); ok("provisional and unchecked line covers all eight", "All eight are provisional" in pv)
         # 7 keyboard chapter navigation, in a clean page so earlier smooth scrolling cannot interfere
         kp = await b.new_page(viewport={"width": 1440, "height": 900}); await kp.goto(URL, wait_until="domcontentloaded"); await kp.wait_for_timeout(1800)
         seq = []

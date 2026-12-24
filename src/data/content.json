@@ -27,7 +27,7 @@
       "n": "03",
       "t": "Naming",
       "s": "now",
-      "note": "Criteria agreed. Exploration under way."
+      "note": "Criteria agreed. Eight names under consideration."
     },
     {
       "k": "visual",
@@ -353,7 +353,7 @@
   "naming": {
     "eyebrow": "The name",
     "head": "A name that will still be right in thirty years.",
-    "lead": "AI Dietitians is the working label for now. The master name is still open, and we are exploring it carefully before anything is shown as a logo.",
+    "lead": "AI Dietitians is the working label for now. The master name is still open. Here is the growing path of names we are exploring, before anything is shown as a logo.",
     "brief": {
       "head": "What the name has to do",
       "items": [
@@ -420,20 +420,71 @@
       "why": "It puts the dietitian at the centre, it is warm rather than clinical, and it gives the word diet back its original meaning."
     },
     "directions": {
-      "head": "Two directions we are exploring",
-      "lead": "Provisional and unscored. These are being explored, not recommended. Neither has been checked for availability.",
-      "items": [
-        {
-          "k": "DIAITA",
-          "say": "dee-AY-ta",
-          "v": "The Greek root itself. It puts the profession at the centre of the name."
-        },
-        {
-          "k": "DAITA",
-          "say": "day-ta, or dah-ta",
-          "v": "A shortened form that quietly carries Dietitians, AI, Trusted, Always. How it is said is still to be settled."
-        }
-      ]
+      "head": "An open path of names",
+      "lead": "These are the names we are considering, shown together and not ranked. All are provisional, none has been checked for availability, and the list is open: more can join it.",
+      "rooted": {
+        "head": "Rooted in the Greek word",
+        "items": [
+          {
+            "k": "DIAITA",
+            "say": "dee-AY-ta",
+            "v": "The Greek root itself. It puts the profession at the centre of the name."
+          },
+          {
+            "k": "DAITA",
+            "say": "day-ta, or dah-ta",
+            "v": "A shortened form that quietly carries Dietitians, AI, Trusted, Always. How it is said is still to be settled."
+          }
+        ]
+      },
+      "concepts": {
+        "head": "Built from the promise",
+        "lead": "Each of these reads as a phrase built from the brand's promise, with AI picked out inside a familiar or intuitive name. They are working wordmark ideas and proposed meanings, not final logos.",
+        "items": [
+          {
+            "k": "CLAIRE",
+            "expands": "Clinician-Led Artificial Intelligence for Responsible, Evidence-informed care.",
+            "meaning": "Inspired by clarity and a familiar human name, Claire represents approachable intelligence, clinical leadership, professional trust and confidence in care.",
+            "say": "Claire",
+            "attr": "Clinical trust"
+          },
+          {
+            "k": "NAITURE",
+            "expands": "Nutrition and Artificial Intelligence, Together Under Real Expertise.",
+            "meaning": "A reinterpretation of nature, connecting nourishment, human wellbeing and technological innovation. It represents technology working in harmony with humanity.",
+            "say": "Nature",
+            "attr": "Natural human wellbeing"
+          },
+          {
+            "k": "CAIRE",
+            "expands": "Collaborative Artificial Intelligence for Responsible, Evidence-informed care.",
+            "meaning": "A modern interpretation of the word care. It represents compassionate healthcare, collaboration and technology designed to support better human experiences.",
+            "say": "Care",
+            "attr": "Compassionate healthcare"
+          },
+          {
+            "k": "DAILA",
+            "expands": "Dietitians and Artificial Intelligence in the Loop. Always.",
+            "meaning": "A humanised name built directly from the brand's founding philosophy. Daila represents the enduring partnership between dietitians and artificial intelligence, with human expertise remaining central.",
+            "say": "Day-la",
+            "attr": "Dietitian-led philosophy"
+          },
+          {
+            "k": "CAILA",
+            "expands": "Clinicians and Artificial Intelligence in the Loop. Always.",
+            "meaning": "A human-centred healthcare identity that represents collaboration between clinical professionals and intelligent technology, with the flexibility to expand into broader healthcare disciplines.",
+            "say": "Kay-la",
+            "attr": "Broader healthcare scalability"
+          },
+          {
+            "k": "AIDEN",
+            "expands": "Artificial Intelligence and Dietitian Expertise in Nutrition.",
+            "meaning": "A familiar human name that also evokes assistance through the word aid. Aiden represents intelligent support, professional expertise and a trusted partner in nutrition care.",
+            "say": "Ay-den",
+            "attr": "Intelligent assistance"
+          }
+        ]
+      }
     }
   },
   "next": {
@@ -449,7 +500,7 @@
       {
         "k": "V2",
         "t": "Next",
-        "v": "A name shortlist, explored in more depth, with the reasoning shown."
+        "v": "The name path narrowed and explored in more depth, with the reasoning shown."
       },
       {
         "k": "V3",
