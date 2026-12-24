@@ -11,6 +11,10 @@ import Origin from '../components/Origin.jsx';
 import Versions from '../components/Versions.jsx';
 import NameCards from '../components/NameCards.jsx';
 import Sounds from '../components/Sounds.jsx';
+import Swatches from '../components/Swatches.jsx';
+import { Handout, Deck } from '../components/Samples.jsx';
+import Wordmarks from '../components/Wordmarks.jsx';
+import ReviewForm from '../components/ReviewForm.jsx';
 
 const chapters = [
   { id: 'top', label: 'Start' },
@@ -21,10 +25,11 @@ const chapters = [
   { id: 'serves', label: 'Who it serves' },
   { id: 'voices', label: 'The voices and Alex' },
   { id: 'name', label: 'The name' },
+  { id: 'colour', label: 'Colour directions' },
   { id: 'next', label: 'What comes next' },
 ];
 const nn = (id) => String(chapters.findIndex((c) => c.id === id) - 1).padStart(2, '0');
-const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: VO, naming: N, next: X, meta: M } = C;
+const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: VO, naming: N, colour: K, next: X, meta: M } = C;
 ---
 <Base>
   <Chrome client:load chapters={chapters} />
@@ -205,7 +210,60 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
     </div>
   </section>
 
-  <!-- 07 WHAT COMES NEXT -->
+  <!-- 07 COLOUR DIRECTIONS -->
+  <section id="colour" class="chap white">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('colour')}</span><i></i><span>{K.eyebrow}</span></div>
+      <h2 class="big" style="max-width:20ch">{K.head}</h2>
+      <p class="lead">{K.lead}</p>
+      <p class="small" style="margin-top:14px">{K.status}</p>
+
+      <div class="expr" id="colour-independent">
+        <div class="exh"><span class="tag">{K.independent.k} expression</span><h3>{K.independent.head}</h3><p>{K.independent.for}</p></div>
+        <Swatches client:visible colours={K.independent.colours} expression="ind" />
+        <Handout />
+      </div>
+
+      <div class="expr" id="colour-corporate">
+        <div class="exh"><span class="tag">{K.corporate.k} expression</span><h3>{K.corporate.head}</h3><p>{K.corporate.for}</p></div>
+        <Swatches client:visible colours={K.corporate.colours} expression="cor" />
+        <Deck />
+        <p class="small">{K.corporate.note}</p>
+      </div>
+
+      <div class="expr" id="colour-together">
+        <div class="exh"><span class="tag">One master brand</span><h3>{K.together.head}</h3><p>{K.together.lead}</p></div>
+        <h4 class="grp">{K.together.wordHead}</h4>
+        <Wordmarks client:visible promise={K.together.promise} />
+        <p class="small" style="margin-top:6px">{K.together.wordNote}</p>
+      </div>
+
+      <div class="expr" id="colour-contrast">
+        <div class="exh"><span class="tag">Legibility</span><h3>{K.contrast.head}</h3><p>{K.contrast.lead}</p></div>
+        <ul class="pairs">
+          {K.contrast.good.map((g) => (
+            <li class="pair"><span class="pv" style={`background:${g.bh};color:${g.ah}`}>Aa</span><span class="pt"><b>{g.a} on {g.b}</b><i>{g.g}</i></span><span class="pr">{g.r}:1<em>Suitable for text</em></span></li>
+          ))}
+        </ul>
+        <h4 class="grp">Accents only, not ordinary small text</h4>
+        <ul class="pairs decor">
+          {K.contrast.decor.map((g) => (
+            <li class="pair"><span class="pv" style={`background:${g.bh};color:${g.ah}`}>Aa</span><span class="pt"><b>{g.a} on {g.b}</b></span><span class="pr">{g.r}:1<em>Decorative</em></span></li>
+          ))}
+        </ul>
+        <p class="small">{K.contrast.decorNote}</p>
+        <h4 class="grp">{K.contrast.words}</h4>
+        <p class="small">{K.contrast.wordsNote}</p>
+      </div>
+
+      <div class="expr review" id="review">
+        <div class="exh"><span class="tag">{K.review.eyebrow}</span><h3>{K.review.head}</h3><p>{K.review.lead}</p></div>
+        <ReviewForm client:visible c={K.review} />
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 WHAT COMES NEXT -->
   <section id="next" class="chap dark">
     <div class="wrap">
       <div class="eyebrow"><span class="num">{nn('next')}</span><i></i><span>{X.eyebrow}</span></div>

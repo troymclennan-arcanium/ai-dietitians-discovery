@@ -5,7 +5,7 @@
     "versionLabel": "Version 1",
     "date": "24 December 2026",
     "preparedBy": "Arcanium Business Solutions",
-    "status": "A first look inside the discovery phase. Nothing here is final and nothing needs a decision yet."
+    "status": "A first look inside the discovery phase. Nothing here is final. The colour chapter near the end asks for your thoughts on working colour directions."
   },
   "journey": [
     {
@@ -32,9 +32,9 @@
     {
       "k": "visual",
       "n": "04",
-      "t": "Master logo, colour and type",
+      "t": "Colour, master logo and type",
       "s": "next",
-      "note": "Begins once naming is settled."
+      "note": "Working colour directions are now shown for review. The master logo and type follow once naming is settled."
     },
     {
       "k": "apply",
@@ -55,7 +55,7 @@
     "eyebrow": "Brand discovery",
     "head": "Dietitians in the loop. Always.",
     "lead": "This is the first look inside how we are building the AI Dietitians brand. It shows the thinking that comes before any logo: who the brand is, what it stands for, who it serves, and how it will find its name.",
-    "foot": "Black and white on purpose. There is no logo or colour yet, and we will not pretend otherwise. Each version of this site adds a layer."
+    "foot": "Black and white on purpose, with one exception: a colour chapter near the end shows two working colour directions for review. There is no logo yet, and we will not pretend otherwise. Each version of this site adds a layer."
   },
   "spine": {
     "eyebrow": "Who the brand is",
@@ -625,12 +625,12 @@
   "next": {
     "eyebrow": "What comes next",
     "head": "Each version adds a layer.",
-    "lead": "We build the whole proposition together, then present it as one. There is nothing for you to approve here.",
+    "lead": "We build the whole proposition together, then present it as one. The colour directions are open for your review, and nothing else here needs a decision yet.",
     "versions": [
       {
         "k": "V1",
         "t": "Now",
-        "v": "Strategy, voice, audiences and the start of naming. Black and white."
+        "v": "Strategy, voice, audiences, the start of naming and two working colour directions for review."
       },
       {
         "k": "V2",
@@ -640,7 +640,7 @@
       {
         "k": "V3",
         "t": "Then",
-        "v": "The master identity: logo and wordmark options, colour and type, with Alex alongside."
+        "v": "The master identity: logo and wordmark options and type, with the colour direction settled and Alex alongside."
       },
       {
         "k": "V4",
@@ -649,5 +649,246 @@
       }
     ],
     "close": "Dietitians in the loop. Always."
+  },
+  "colour": {
+    "eyebrow": "Working colour directions",
+    "head": "Two expressions of one master brand.",
+    "lead": "One brand voice stays the anchor. Language and treatment adapt for each audience, and so does the palette. Here are two working colour directions for consideration. They are shown for review, and they are not a final identity.",
+    "status": "Working palette / 24 December 2026. The colour values come from the brand strategy. The applications shown here are recommendations for review.",
+    "guideSource": "Source: the AI Dietitians Pink Colour Guide.",
+    "independent": {
+      "k": "Independent",
+      "head": "Ivory and Rich Berry",
+      "for": "For independent practices, lead with a warm page and a clear reading order. Give the dietitian's words the most space. Use berry to draw attention to the next step.",
+      "colours": [
+        {
+          "k": "Ivory White",
+          "hex": "#F6F1E7",
+          "rgb": "246, 241, 231",
+          "use": "Use as the main background for client handouts, onboarding screens and light slides. It leaves space around the copy and keeps the palette warm.",
+          "role": "Ground",
+          "slot": "ivory"
+        },
+        {
+          "k": "Rich Berry",
+          "hex": "#9B0360",
+          "rgb": "155, 3, 96",
+          "use": "Use for the primary action, links and the defining detail in the wordmark. It gives the eye a clear starting point. Set button text in Ivory White.",
+          "role": "Action",
+          "slot": "berry"
+        },
+        {
+          "k": "Fresh Mint",
+          "hex": "#80CCB3",
+          "rgb": "128, 204, 179",
+          "use": "Use behind a tip, a follow-up summary or a \"What happens next\" panel. It groups related guidance without competing with the primary action. Use Soft Ink text.",
+          "role": "Support",
+          "slot": "mint"
+        },
+        {
+          "k": "Rich Coral",
+          "hex": "#E95B60",
+          "rgb": "233, 91, 96",
+          "use": "Use sparingly for an illustration, a small marker or an underline. It adds warmth. Keep the words beside the accent in Soft Ink on ivory.",
+          "role": "Accent",
+          "slot": "coral"
+        },
+        {
+          "k": "Soft Ink",
+          "hex": "#3A3638",
+          "rgb": "58, 54, 56",
+          "use": "Set paragraphs, instructions, form labels and most of the wordmark in Soft Ink. It carries detail clearly on both ivory and mint.",
+          "role": "Text",
+          "slot": "ink"
+        }
+      ],
+      "sample": "In a practice handout"
+    },
+    "corporate": {
+      "k": "Corporate",
+      "head": "Charcoal and Vivid Pink",
+      "for": "For healthcare organisations, use a dark opening slide and light pages for detailed reading. Let Vivid Pink identify the brand. Keep figures, evidence and decisions easy to read.",
+      "colours": [
+        {
+          "k": "Charcoal",
+          "hex": "#252629",
+          "rgb": "37, 38, 41",
+          "use": "Use for presentation covers, navigation and the corporate wordmark background. It gives the bright accent a stable base and supports ivory type.",
+          "role": "Ground",
+          "slot": "charcoal"
+        },
+        {
+          "k": "Deep Plum",
+          "hex": "#281437",
+          "rgb": "40, 20, 55",
+          "use": "Use for a section divider or a feature panel in a product demonstration. It adds depth to the dark palette. Choose either plum or charcoal for each large surface.",
+          "role": "Ground",
+          "slot": "plum"
+        },
+        {
+          "k": "Vivid Pink",
+          "hex": "#F52A8A",
+          "rgb": "245, 42, 138",
+          "use": "Reserve for the loop, a short wordmark detail or a graphic marker. It links the corporate design to the independent palette. Keep small text and button labels off this pink.",
+          "role": "Accent",
+          "slot": "pink"
+        },
+        {
+          "k": "Soft Lavender",
+          "hex": "#B8B2CC",
+          "rgb": "184, 178, 204",
+          "use": "Use for secondary labels on charcoal, supporting diagrams or a table header with charcoal text. This gives context a quieter place beside the main message.",
+          "role": "Support",
+          "slot": "lav"
+        },
+        {
+          "k": "Ivory White",
+          "hex": "#F6F1E7",
+          "rgb": "246, 241, 231",
+          "use": "Use for headlines on dark covers and as the background of detailed slides, proposals and reports. It is the common colour across both audiences.",
+          "role": "Text",
+          "slot": "ivory"
+        }
+      ],
+      "sample": "In a leadership presentation",
+      "note": "Deep Plum and Soft Lavender are descriptive labels for the existing hex values. The two pinks serve different roles. Keep each with its intended background."
+    },
+    "together": {
+      "head": "Using the colours together",
+      "lead": "Ivory White is the shared colour across both audiences. The same master identity appears in each expression, and the wordmark detail keeps to the same letters in both.",
+      "wordHead": "Wordmarks and the brand promise",
+      "wordNames": [
+        "HAILO",
+        "SIELA",
+        "OVELO"
+      ],
+      "wordNote": "Highlight AI in HAILO, the opening S in SIELA or both circles in OVELO. Keep the same letters highlighted across both palettes. These are naming studies. The final name and logo remain open.",
+      "promise": "Keep \"Dietitians in the loop. Always.\" legible in Soft Ink on ivory or Ivory White on charcoal. Give \"Always\" a signature style where space allows. Use regular type at small sizes."
+    },
+    "contrast": {
+      "head": "Text pairings for screens",
+      "lead": "For ordinary text, use a minimum contrast ratio of 4.5 to 1. These values use the exact solid sRGB colours. Check the finished screen again if you add transparency, photos or gradients.",
+      "good": [
+        {
+          "g": "Independent",
+          "a": "Soft Ink",
+          "ah": "#3A3638",
+          "b": "Ivory",
+          "bh": "#F6F1E7",
+          "r": "10.57"
+        },
+        {
+          "g": "Independent",
+          "a": "Ivory",
+          "ah": "#F6F1E7",
+          "b": "Berry",
+          "bh": "#9B0360",
+          "r": "7.24"
+        },
+        {
+          "g": "Supporting",
+          "a": "Soft Ink",
+          "ah": "#3A3638",
+          "b": "Mint",
+          "bh": "#80CCB3",
+          "r": "6.35"
+        },
+        {
+          "g": "Supporting",
+          "a": "Charcoal",
+          "ah": "#252629",
+          "b": "Lavender",
+          "bh": "#B8B2CC",
+          "r": "7.41"
+        },
+        {
+          "g": "Corporate",
+          "a": "Ivory",
+          "ah": "#F6F1E7",
+          "b": "Charcoal",
+          "bh": "#252629",
+          "r": "13.44"
+        },
+        {
+          "g": "Corporate",
+          "a": "Ivory",
+          "ah": "#F6F1E7",
+          "b": "Plum",
+          "bh": "#281437",
+          "r": "14.98"
+        }
+      ],
+      "decor": [
+        {
+          "a": "Vivid Pink",
+          "ah": "#F52A8A",
+          "b": "Charcoal",
+          "bh": "#252629",
+          "r": "4.02"
+        },
+        {
+          "a": "Vivid Pink",
+          "ah": "#F52A8A",
+          "b": "Plum",
+          "bh": "#281437",
+          "r": "4.48"
+        },
+        {
+          "a": "Coral",
+          "ah": "#E95B60",
+          "b": "Ivory",
+          "bh": "#F6F1E7",
+          "r": "3.04"
+        }
+      ],
+      "decorNote": "Vivid Pink on charcoal reaches 4.02:1. Even on Deep Plum it reaches only 4.48:1. For small labels, use ivory on either dark surface. Coral on ivory reaches 3.04:1, so keep it decorative.",
+      "words": "Before a design goes out",
+      "wordsNote": "Label every status in words. For example, show \"Review needed\" beside an icon so the colour is never the only clue. Check the exported deck at presentation size. For print, proof the colours on the intended stock."
+    },
+    "review": {
+      "eyebrow": "Your review",
+      "head": "Tell us what you think of these colour directions.",
+      "lead": "Choose an option for each part, add a comment if you would like to, and send it. You can answer one part, two or all three.",
+      "scope": "This is feedback on working colour direction only. It is not an approval of a name or a logo, a change to the scope of work, or sign-off on a second package.",
+      "options": [
+        {
+          "v": "approve",
+          "t": "Approve direction"
+        },
+        {
+          "v": "revise",
+          "t": "Not approved / revise"
+        },
+        {
+          "v": "thoughts",
+          "t": "Provide thoughts / feedback"
+        }
+      ],
+      "parts": [
+        {
+          "k": "independent",
+          "t": "Independent expression",
+          "s": "Ivory and Rich Berry"
+        },
+        {
+          "k": "corporate",
+          "t": "Corporate expression",
+          "s": "Charcoal and Vivid Pink"
+        },
+        {
+          "k": "together",
+          "t": "The two together",
+          "s": "How they work as one master identity"
+        }
+      ],
+      "privacy": "Your answers are sent to Arcanium Business Solutions and stored privately. They are not shown on this page and they are not stored in the public repository.",
+      "name": "Your name",
+      "role": "Your role (optional)",
+      "comment": "Comments (optional)",
+      "send": "Send review",
+      "sending": "Sending",
+      "thanks": "Thank you. Your review has been sent to Arcanium Business Solutions.",
+      "fail": "We could not send that just now. Please try again, or reply to the email you received this link in."
+    }
   }
 }

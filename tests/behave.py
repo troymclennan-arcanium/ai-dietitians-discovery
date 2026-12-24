@@ -67,7 +67,7 @@ async def main():
         kp = await b.new_page(viewport={"width": 1440, "height": 900}); await kp.goto(URL, wait_until="domcontentloaded"); await kp.wait_for_timeout(1800)
         SET = "()=>new Promise(r=>{let l=-1,n=0;const t=setInterval(()=>{const y=Math.round(scrollY);if(y===l){n++}else{n=0;l=y}if(n>=8){clearInterval(t);r(y)}},150)})"
         names = await kp.evaluate("[...document.querySelectorAll('.rail a')].map(a=>a.textContent.trim())"); got = []
-        for i in range(8):
+        for i in range(len(names) - 1):
             await kp.keyboard.press("ArrowDown"); await kp.wait_for_timeout(300); await kp.evaluate(SET)
             lab = await kp.evaluate("document.querySelector('.rail a.on .lab').textContent")
             off = await kp.evaluate("(l)=>{const a=[...document.querySelectorAll('.rail a')].find(x=>x.textContent.trim()===l);return Math.round(document.getElementById(a.getAttribute('href').slice(1)).getBoundingClientRect().top)}", lab); got.append((lab, off))
@@ -75,6 +75,6 @@ async def main():
         await kp.keyboard.press("ArrowUp"); await kp.wait_for_timeout(300); await kp.evaluate(SET); back = await kp.evaluate("document.querySelector('.rail a.on .lab').textContent"); ok("ArrowUp goes back one chapter", back == names[-2], back); await kp.close()
         # 8 rail links resolve
         ids = await pg.evaluate("[...document.querySelectorAll('.rail a')].map(a=>a.getAttribute('href').slice(1))"); miss = [i for i in ids if not await pg.query_selector("#" + i)]
-        ok("rail links all resolve", not miss and len(ids) == 9, f"{len(ids)} links, missing {miss}")
+        ok("rail links all resolve", not miss and len(ids) == len(await pg.evaluate("[...document.querySelectorAll('section.chap, header.hero, section.jny')].map(s=>s.id)")), f"{len(ids)} links, missing {miss}")
         print("page errors:", errs); await b.close()
 asyncio.run(main())

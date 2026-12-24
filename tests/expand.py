@@ -14,6 +14,10 @@ async def main():
             pg = await b.new_page(viewport={"width": w, "height": h}); await pg.goto(URL, wait_until="domcontentloaded"); await pg.wait_for_timeout(1400)
             for y in range(0, 15000, 500): await pg.evaluate("(y)=>window.scrollTo(0,y)", y); await pg.wait_for_timeout(90)   # wake every island
             await pg.wait_for_timeout(1200)
+            # wait until every island has hydrated: on a real network the scripts arrive after the HTML, and a click before then does nothing
+            try: await pg.wait_for_function("()=>document.querySelectorAll('astro-island[ssr]').length===0", timeout=15000)
+            except Exception: print("WARN: some islands had not hydrated after 15s")
+            await pg.wait_for_timeout(1500)
             for name, item, trig, panel in GROUPS:
                 n = await pg.evaluate("(s)=>document.querySelectorAll(s).length", item)
                 for i in range(n):
