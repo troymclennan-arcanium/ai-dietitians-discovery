@@ -15,6 +15,7 @@ import Swatches from '../components/Swatches.jsx';
 import { Handout, Deck } from '../components/Samples.jsx';
 import Wordmarks from '../components/Wordmarks.jsx';
 import ReviewForm from '../components/ReviewForm.jsx';
+import { SectionFeedback, NameHeart } from '../components/Feedback.jsx';
 
 const chapters = [
   { id: 'top', label: 'Start' },
@@ -72,6 +73,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
         <span class="k">{S.horizon.k}</span>
         <div><p class="v">{S.horizon.v}</p><p class="d">{S.horizon.d}</p></div>
       </div>
+      <SectionFeedback client:visible id="who" label="Who the brand is" />
     </div>
   </section>
 
@@ -92,6 +94,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
       </div>
       <h3 class="sub">{V.filterHead}</h3>
       <ol class="filter">{V.filter.map((f) => (<li>{f}</li>))}</ol>
+      <SectionFeedback client:visible id="stands" label="What it stands for" />
     </div>
   </section>
 
@@ -117,6 +120,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
       <div class="rew" role="list" aria-label="Say this instead">
         {P.rewrites.map((r) => (<div role="listitem"><span class="no">{r.no}</span><span class="ar" aria-hidden="true">to</span><span class="yes">{r.yes}</span></div>))}
       </div>
+      <SectionFeedback client:visible id="voice" label="Personality and voice" />
     </div>
   </section>
 
@@ -128,6 +132,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
       <p class="lead">{A.lead}</p>
       <Audiences client:visible items={A.items} sayLabel={A.sayLabel} sayNote={A.sayNote} />
       <p class="hyp">{A.hypothesis}</p>
+      <SectionFeedback client:visible id="serves" label="Who it serves" />
     </div>
   </section>
 
@@ -150,6 +155,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
         </div>
         <Conversation client:visible no={VO.alex.example.no} yes={VO.alex.example.yes} />
       </div>
+      <SectionFeedback client:visible id="voices" label="The voices and Alex" />
     </div>
   </section>
 
@@ -192,7 +198,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
           {t.kind === 'rooted' ? (
             <div class="dirs">
               {t.items.map((d) => (
-                <div class="dir"><span class="prov">Provisional</span><h3>{d.k}</h3><span class="sy">{d.say}</span><p>{d.v}</p></div>
+                <div class="dir"><span class="prov">Provisional</span><h3>{d.k}</h3><span class="sy">{d.say}</span><p>{d.v}</p><div class="nhw nhw-d"><NameHeart client:visible name={d.k} /></div></div>
               ))}
             </div>
           ) : (
@@ -207,6 +213,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
         <Sounds client:visible items={N.directions.sounds.items} />
       </div>
       <p class="dnote">{N.directions.caveat}</p>
+      <SectionFeedback client:visible id="name" label="The name" />
     </div>
   </section>
 
@@ -260,6 +267,7 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
         <div class="exh"><span class="tag">{K.review.eyebrow}</span><h3>{K.review.head}</h3><p>{K.review.lead}</p></div>
         <ReviewForm client:visible c={K.review} />
       </div>
+      <SectionFeedback client:visible id="colour" label="Colour directions" />
     </div>
   </section>
 

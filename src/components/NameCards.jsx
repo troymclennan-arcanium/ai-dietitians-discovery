@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { NameHeart } from './Feedback.jsx';
 
 // A group of names as cards. Each card shows the name, how it is said and its attribute, plus the expansion and meaning.
 // Server-rendered with every card OPEN, so the full content is visible with no JavaScript at all. Once the script
@@ -33,6 +34,7 @@ export default function NameCards({ items, big = false, group = 'n' }) {
                 </motion.div>
               )}
             </AnimatePresence>
+            <div className="nhw"><NameHeart name={n.k} /></div>
           </li>
         );
       })}

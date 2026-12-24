@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { NameHeart } from './Feedback.jsx';
 
 // The eight sounds we listened to, as a quiet scannable list. Server-rendered with every working note OPEN so it is
 // fully readable with no JavaScript. Once the script loads, the notes fold away and open one at a time on tap.
@@ -28,6 +29,7 @@ export default function Sounds({ items }) {
                 </motion.div>
               )}
             </AnimatePresence>
+            <div className="nhw nhw-s"><NameHeart name={s.k} /></div>
           </li>
         );
       })}
