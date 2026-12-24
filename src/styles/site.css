@@ -256,7 +256,15 @@ h2.big { font-size: clamp(34px, 5vw, 66px); max-width: 17ch; margin-bottom: 26px
 .rv-done { max-width: 70ch; padding: 28px 30px; border: 1px solid var(--white); } .rv-done h3 { color: var(--white); font-size: clamp(24px, 3vw, 36px); margin-bottom: 10px; } .rv-done p { color: #D2D2D6; }
 @media (max-width: 1080px) { .sw { grid-template-columns: repeat(3, 1fr); } .pairs { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 860px) { .sw { grid-template-columns: 1fr 1fr; } .deck, .wgrid, .pairs, .rv-who { grid-template-columns: 1fr; } .slide { min-height: 0; } .pair { grid-template-columns: 56px 1fr auto; } }
-@media (max-width: 480px) { .sw { grid-template-columns: 1fr; } .swi { display: grid; grid-template-columns: 110px 1fr; } .swi .chip { aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--line); } }
+@media (max-width: 480px) { .sw { grid-template-columns: 1fr; } .swi .chip { aspect-ratio: 16 / 7; } }
+/* phone tidy: nothing in the colour chapter may sit on top of anything else or push the page wider */
+#colour, #colour * { overflow-wrap: anywhere; min-width: 0; }
+#colour .wrap { overflow-x: clip; }
+.swi .meta .codes span { white-space: nowrap; }
+.rv-part legend { display: block; max-width: 100%; padding: 0 8px; } .rv-part legend b, .rv-part legend span { display: block; margin: 0; } .rv-part legend span { margin-top: 2px; }
+.wms .seg { display: flex; flex-wrap: wrap; width: 100%; } .wms .seg button { flex: 1 1 auto; }
+.pair .pt, .pair .pr { min-width: 0; }
+@media (max-width: 860px) { .exh h3 { overflow-wrap: break-word; hyphens: manual; } .tile .w { letter-spacing: .02em; } }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 @media print { .rail, .topbar, .brandmark, .vtag, .cue { display: none; } .chap { break-inside: avoid; } }
