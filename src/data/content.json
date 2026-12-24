@@ -848,7 +848,7 @@
     "review": {
       "eyebrow": "Your review",
       "head": "Tell us what you think of these colour directions.",
-      "lead": "Choose an option for each part, add a comment if you would like to, and send it. You can answer one part, two or all three.",
+      "lead": "Choose an option for each part and add a comment if you would like to. You can answer one part, two or all three. Your answers join the rest of your feedback, which you send once at the end of the page.",
       "scope": "This is feedback on working colour direction only. It is not an approval of a name or a logo, a change to the scope of work, or sign-off on a second package.",
       "options": [
         {

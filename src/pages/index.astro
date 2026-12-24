@@ -15,7 +15,7 @@ import Swatches from '../components/Swatches.jsx';
 import { Handout, Deck } from '../components/Samples.jsx';
 import Wordmarks from '../components/Wordmarks.jsx';
 import ReviewForm from '../components/ReviewForm.jsx';
-import { SectionFeedback, NameHeart } from '../components/Feedback.jsx';
+import { SectionFeedback, NameHeart, SendFeedback } from '../components/Feedback.jsx';
 
 const chapters = [
   { id: 'top', label: 'Start' },
@@ -28,6 +28,7 @@ const chapters = [
   { id: 'name', label: 'The name' },
   { id: 'colour', label: 'Colour directions' },
   { id: 'next', label: 'What comes next' },
+  { id: 'send', label: 'Send your feedback' },
 ];
 const nn = (id) => String(chapters.findIndex((c) => c.id === id) - 1).padStart(2, '0');
 const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: VO, naming: N, colour: K, next: X, meta: M } = C;
@@ -280,6 +281,14 @@ const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: V
       <Versions client:visible items={X.versions} />
       <p class="close">Dietitians in the loop. <em>Always.</em></p>
       <div class="foot-note"><span>{M.preparedBy}</span><span>{M.versionLabel} &middot; {M.date}</span></div>
+    </div>
+  </section>
+
+  <!-- 09 SEND YOUR FEEDBACK -->
+  <section id="send" class="chap white">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('send')}</span><i></i><span>Your feedback</span></div>
+      <SendFeedback client:visible />
     </div>
   </section>
 </Base>
