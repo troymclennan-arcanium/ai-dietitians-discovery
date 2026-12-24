@@ -29,8 +29,11 @@ function load() {
   } catch (e) { /* unreadable draft: start clean */ }
   emit();
 }
+// Read the saved draft as soon as this file runs in the browser, before any control can be touched, so a late load
+// can never overwrite something the reviewer has just typed.
+if (typeof window !== 'undefined') load();
 function persist() { try { localStorage.setItem(LS, JSON.stringify(draft)); saveFailed = false; } catch (e) { saveFailed = true; } }
-function update(fn) { draft = fn(draft); persist(); emit(); }
+function update(fn) { load(); draft = fn(draft); persist(); emit(); }
 function clearDraft() { draft = EMPTY; try { localStorage.removeItem(LS); } catch (e) { /* ignore */ } emit(); }
 export function useDraft() {
   const d = useSyncExternalStore(subscribe, snap, () => EMPTY);

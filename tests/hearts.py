@@ -78,6 +78,12 @@ async def main():
         # empty send refused locally
         c = len(sent); await pg.locator("#send").scroll_into_view_if_needed(); await pg.get_by_role("button", name="Send my feedback").click(); await pg.wait_for_timeout(400)
         ok("sending with nothing added is refused and nothing is posted", len(sent) == c and "nothing to send" in (await pg.locator(".sf-err").inner_text()).lower())
+        # REGRESSION: a name typed straight after a reload must stick and be sent
+        await pg.reload(wait_until="domcontentloaded"); await pg.wait_for_timeout(900); await wake(pg)
+        await pg.locator(".ncards.big .ncard").first.locator(".nh-b").click()
+        await pg.reload(wait_until="domcontentloaded"); await pg.wait_for_timeout(500); await wake(pg)
+        await pg.locator("#sf-name").fill("TEST After Reload"); await pg.wait_for_timeout(300)
+        ok("a name typed right after a reload is kept", await pg.locator("#sf-name").input_value() == "TEST After Reload")
         # a name given is sent, and mail-delayed wording is honest
         await pg.locator("#sf-name").fill("TEST Reviewer"); await pg.locator("#sf-all").fill("TEST closing note")
         mode["mail"] = False; await pg.get_by_role("button", name="Send my feedback").click(); await pg.wait_for_timeout(900)
