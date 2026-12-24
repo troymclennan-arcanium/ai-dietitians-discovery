@@ -20,7 +20,7 @@ export default function Chrome({ chapters = [] }) {
     };
     const pick = () => {
       const cur = els[currentIndex()];
-      if (cur) { setActive(cur.id); setDark(cur.classList.contains('dark') || cur.classList.contains('open')); }
+      if (cur) { setActive(cur.id); setDark(cur.classList.contains('dark') || cur.classList.contains('hero')); }
     };
     pick();
     addEventListener('scroll', pick, { passive: true });
@@ -33,7 +33,20 @@ export default function Chrome({ chapters = [] }) {
       const y = scrollY; let target = null;
       if (down) { target = els.find((x) => x.getBoundingClientRect().top + y > y + 24); }
       else { for (let i = els.length - 1; i >= 0; i--) { if (els[i].getBoundingClientRect().top + y < y - 24) { target = els[i]; break; } } }
-      if (target) target.scrollIntoView();
+      if (target) {
+        const id = target.id;
+        // Tall chapters fold open panels away as they wake, so the page can shrink while we scroll. Jump instantly,
+        // then keep re-aiming at this chapter's live top until the layout stops moving (or 3 seconds pass).
+        const html = document.documentElement; const prev = html.style.scrollBehavior; html.style.scrollBehavior = 'auto';
+        const aim = () => { const t = document.getElementById(id); if (t) window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY); };
+        aim();
+        let steady = 0, last = document.documentElement.scrollHeight, ticks = 0;
+        const iv = setInterval(() => {
+          ticks += 1; const h = document.documentElement.scrollHeight;
+          steady = h === last ? steady + 1 : 0; last = h; aim();
+          if (steady >= 4 || ticks > 25) { clearInterval(iv); html.style.scrollBehavior = prev; }
+        }, 120);
+      }
     };
     addEventListener('keydown', key);
     return () => { removeEventListener('scroll', pick); removeEventListener('keydown', key); };

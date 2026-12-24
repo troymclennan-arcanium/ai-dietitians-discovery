@@ -3,9 +3,9 @@
 import asyncio, os, sys
 from playwright.async_api import async_playwright
 URL = os.environ.get("URL", "http://localhost:4401/"); W = int(os.environ.get("W", "1440")); H = int(os.environ.get("H", "900"))
-SEC = "header.open, section.jny, section.chap"
+SEC = "header.hero, section.jny, section.chap"
 JS = """()=>{
- const bad=[];const secs=[...document.querySelectorAll('header.open, section.jny, section.chap')];
+ const bad=[];const secs=[...document.querySelectorAll('header.hero, section.jny, section.chap')];
  secs.forEach((s,si)=>{const id=s.id||('sec'+si);
   s.querySelectorAll('h1,h2,h3,h4,p,li,dt,dd,button,blockquote,small,.k,.v').forEach(e=>{
    const txt=(e.innerText||'').trim(); if(!txt) return;

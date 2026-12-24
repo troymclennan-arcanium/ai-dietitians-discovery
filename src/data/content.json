@@ -65,27 +65,41 @@
       {
         "k": "Purpose",
         "q": "Why we exist",
-        "v": "To empower the professional, elevate the profession and benefit the community."
+        "v": "To empower the professional, elevate the profession and benefit the community.",
+        "why": []
       },
       {
         "k": "Mission",
         "q": "What we do",
-        "v": "To connect, equip and empower dietitians through shared knowledge, professional resources and intelligent technology."
+        "v": "To connect, equip and empower dietitians through shared knowledge, professional resources and intelligent technology.",
+        "why": [
+          "The business brings clinical expertise and technical capability together to create a connected professional ecosystem that equips dietitians, strengthens the profession and supports high-quality, individualised care."
+        ]
       },
       {
         "k": "Vision",
         "q": "The future we believe in",
-        "v": "A connected profession. A shared standard of excellence. Quality care for everyone."
+        "v": "A connected profession. A shared standard of excellence. Quality care for everyone.",
+        "why": [
+          "The identity must reflect the organisation it intends to become over the coming decades, rather than being tied to the software it offers today."
+        ]
       },
       {
         "k": "Belief",
         "q": "What we hold to",
-        "v": "Technology should elevate human expertise, never replace it."
+        "v": "Technology should elevate human expertise, never replace it.",
+        "why": [
+          "Reassurance that technology supports, rather than replaces, their dietitian."
+        ]
       },
       {
         "k": "Promise",
         "q": "What we will never compromise",
-        "v": "Dietitians in the loop. Always."
+        "v": "Dietitians in the loop. Always.",
+        "why": [
+          "The promise establishes the enduring role of the dietitian: professional judgement, responsibility and individualised care remain human-led.",
+          "It must be substantiated by the way the business develops its products, communicates their capabilities and supports professional practice."
+        ]
       }
     ],
     "position": {

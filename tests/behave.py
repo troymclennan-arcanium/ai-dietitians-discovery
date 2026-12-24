@@ -13,14 +13,20 @@ async def main():
         ok("journey states", st == ["done", "done", "now", "next", "next", "next"] or st == ["done","done","now","next","next","next"], str(st))
         w = await pg.evaluate("document.querySelector('.steps .fill').getBoundingClientRect().width / document.querySelector('.steps').getBoundingClientRect().width")
         ok("journey line draws to the current step (40%)", 0.36 < w < 0.44, f"{w:.2f}")
-        # 2 layers: first open, click another, click to close
-        await pg.evaluate("document.querySelector('#who').scrollIntoView()"); await pg.wait_for_timeout(800)
-        n0 = await pg.evaluate("document.querySelectorAll('.layer.open').length"); await pg.click(".layer:nth-child(3) button"); await pg.wait_for_timeout(500)
-        n1 = await pg.evaluate("[...document.querySelectorAll('.layer')].findIndex(l=>l.classList.contains('open'))"); await pg.click(".layer:nth-child(3) button"); await pg.wait_for_timeout(500)
-        n2 = await pg.evaluate("document.querySelectorAll('.layer.open').length")
-        ok("layers: opens, switches, closes", n0 == 1 and n1 == 2 and n2 == 0, f"{n0},{n1},{n2}")
-        allv = await pg.evaluate("[...document.querySelectorAll('.layer .v')].map(e=>e.innerText.length>5)")
-        ok("all five statements always visible", all(allv) and len(allv) == 5)
+        # 2 layers: Purpose is a plain statement with no toggle; the other four open to a written explanation and fold again
+        await pg.evaluate("document.querySelector('#who').scrollIntoView()"); await pg.wait_for_timeout(900)
+        await pg.evaluate("document.querySelector('#who .layers').scrollIntoView({block:'center'})"); await pg.wait_for_timeout(1200)
+        tog = await pg.evaluate("[...document.querySelectorAll('.layers > .layer')].map(l=>!!l.querySelector('button'))")
+        ok("layers: Purpose is plain, the other four can open", tog == [False, True, True, True, True], str(tog))
+        n0 = await pg.evaluate("document.querySelectorAll('.layers > .layer.open').length"); ok("layers: all folded once loaded", n0 == 0, str(n0))
+        await pg.click(".layers > .layer:nth-child(3) button"); await pg.wait_for_timeout(700)
+        n1 = await pg.evaluate("[...document.querySelectorAll('.layers > .layer')].map(l=>l.classList.contains('open'))"); tx = await pg.inner_text(".layers > .layer.open .why")
+        ok("layers: tapping Vision shows its written explanation", n1 == [False, False, True, False, False] and "coming decades" in tx, tx[:70].replace("\n", " "))
+        await pg.click(".layers > .layer:nth-child(5) button"); await pg.wait_for_timeout(700)
+        n2 = await pg.evaluate("[...document.querySelectorAll('.layers > .layer')].map(l=>l.classList.contains('open'))"); ok("layers: opening Promise closes Vision", n2 == [False, False, False, False, True], str(n2))
+        await pg.click(".layers > .layer:nth-child(5) button"); await pg.wait_for_timeout(700); ok("layers: tapping again closes it", await pg.evaluate("document.querySelectorAll('.layers > .layer.open').length") == 0)
+        allv = await pg.evaluate("[...document.querySelectorAll('.layer .v')].map(e=>e.innerText.length>5)"); ok("layers: all five statements always visible", all(allv) and len(allv) == 5)
+        sz = await pg.evaluate("[...document.querySelectorAll('.layers > .layer')].map(l=>getComputedStyle(l).display+'/'+getComputedStyle(l).minHeight)"); ok("layers: no row picks up hero layout (the original bug)", all(s == 'list-item/0px' for s in sz), str(sz))
         # 3 audiences: click, then keyboard
         await pg.evaluate("document.querySelector('#serves').scrollIntoView()"); await pg.wait_for_timeout(900)
         h0 = await pg.inner_text(".panel h3"); await pg.click(".tabs li:nth-child(3) button"); await pg.wait_for_timeout(700); h1 = await pg.inner_text(".panel h3")
@@ -57,13 +63,16 @@ async def main():
         await pg.click("#tier-sounds .sn:nth-child(6) button"); await pg.wait_for_timeout(600); sx = await pg.inner_text("#tier-sounds .sn.on .snx")
         ok("a sound reference opens its working note (HALO)", "HAILO concept" in sx, sx[:70].replace("\n"," "))
         pv = await pg.evaluate("document.querySelector('.dnote').textContent"); ok("one line says every name is provisional and unchecked", "provisional" in pv and "checked for availability" in pv and "not a recommendation" in pv.lower() or "recommendation" in pv)
-        # 7 keyboard chapter navigation, in a clean page so earlier smooth scrolling cannot interfere
+        # 7 keyboard chapter navigation: each press must land EXACTLY on the next chapter's top, in order (a step-size check hid a real bug before)
         kp = await b.new_page(viewport={"width": 1440, "height": 900}); await kp.goto(URL, wait_until="domcontentloaded"); await kp.wait_for_timeout(1800)
-        seq = []
-        for i in range(3):
-            y0 = await kp.evaluate("scrollY"); await kp.keyboard.press("ArrowDown"); await kp.wait_for_timeout(1800); seq.append((y0, await kp.evaluate("scrollY")))
-        await kp.keyboard.press("ArrowUp"); await kp.wait_for_timeout(1800); back = await kp.evaluate("scrollY")
-        ok("arrow keys step through chapters", all(b2 > a2 + 200 for a2, b2 in seq) and back < seq[-1][1], str(seq) + " back " + str(back)); await kp.close()
+        SET = "()=>new Promise(r=>{let l=-1,n=0;const t=setInterval(()=>{const y=Math.round(scrollY);if(y===l){n++}else{n=0;l=y}if(n>=8){clearInterval(t);r(y)}},150)})"
+        names = await kp.evaluate("[...document.querySelectorAll('.rail a')].map(a=>a.textContent.trim())"); got = []
+        for i in range(8):
+            await kp.keyboard.press("ArrowDown"); await kp.wait_for_timeout(300); await kp.evaluate(SET)
+            lab = await kp.evaluate("document.querySelector('.rail a.on .lab').textContent")
+            off = await kp.evaluate("(l)=>{const a=[...document.querySelectorAll('.rail a')].find(x=>x.textContent.trim()===l);return Math.round(document.getElementById(a.getAttribute('href').slice(1)).getBoundingClientRect().top)}", lab); got.append((lab, off))
+        ok("arrow keys land exactly on each chapter, in order", [g[0] for g in got] == names[1:] and all(abs(g[1]) <= 8 for g in got), str(got))
+        await kp.keyboard.press("ArrowUp"); await kp.wait_for_timeout(300); await kp.evaluate(SET); back = await kp.evaluate("document.querySelector('.rail a.on .lab').textContent"); ok("ArrowUp goes back one chapter", back == names[-2], back); await kp.close()
         # 8 rail links resolve
         ids = await pg.evaluate("[...document.querySelectorAll('.rail a')].map(a=>a.getAttribute('href').slice(1))"); miss = [i for i in ids if not await pg.query_selector("#" + i)]
         ok("rail links all resolve", not miss and len(ids) == 9, f"{len(ids)} links, missing {miss}")
