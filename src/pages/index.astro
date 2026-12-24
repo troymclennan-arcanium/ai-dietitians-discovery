@@ -1,0 +1,200 @@
+---
+import Base from '../layouts/Base.astro';
+import C from '../data/content.json';
+import Chrome from '../components/Chrome.jsx';
+import Ring from '../components/Ring.jsx';
+import Journey from '../components/Journey.jsx';
+import Layers from '../components/Layers.jsx';
+import Audiences from '../components/Audiences.jsx';
+import Conversation from '../components/Conversation.jsx';
+import Origin from '../components/Origin.jsx';
+import Versions from '../components/Versions.jsx';
+
+const chapters = [
+  { id: 'top', label: 'Start' },
+  { id: 'journey', label: 'The journey' },
+  { id: 'who', label: 'Who the brand is' },
+  { id: 'stands', label: 'What it stands for' },
+  { id: 'voice', label: 'Personality and voice' },
+  { id: 'serves', label: 'Who it serves' },
+  { id: 'voices', label: 'The voices and Alex' },
+  { id: 'name', label: 'The name' },
+  { id: 'next', label: 'What comes next' },
+];
+const nn = (id) => String(chapters.findIndex((c) => c.id === id) - 1).padStart(2, '0');
+const { opening: O, spine: S, stands: V, personality: P, audiences: A, voices: VO, naming: N, next: X, meta: M } = C;
+---
+<Base>
+  <Chrome client:load chapters={chapters} />
+  <div class="brandmark">AI Dietitians</div>
+  <div class="vtag">{M.version}</div>
+
+  <!-- OPENING -->
+  <header id="top" class="open">
+    <Ring client:load />
+    <div class="wrap">
+      <div class="eyebrow"><span>{O.eyebrow}</span><i></i><span>{M.versionLabel}</span></div>
+      <h1>Dietitians in the loop. <em>Always.</em></h1>
+      <p class="lead">{O.lead}</p>
+      <p class="foot">{O.foot}</p>
+    </div>
+    <div class="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </header>
+
+  <!-- JOURNEY TRACKER -->
+  <section id="journey" class="jny" aria-labelledby="jny-h">
+    <div class="wrap">
+      <h2 id="jny-h">Where we are in the journey.</h2>
+      <p class="small">{M.status}</p>
+      <Journey client:visible steps={C.journey} />
+    </div>
+  </section>
+
+  <!-- 01 WHO THE BRAND IS -->
+  <section id="who" class="chap dark">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('who')}</span><i></i><span>{S.eyebrow}</span></div>
+      <h2 class="big">{S.head}</h2>
+      <p class="lead">{S.lead}</p>
+      <Layers client:visible items={S.layers} />
+      <div class="pos">
+        <span class="k">{S.position.k}</span>
+        <div><p class="v">{S.position.v}</p><p class="d">{S.position.d}</p><p class="cav">{S.position.caveat}</p></div>
+      </div>
+      <div class="pos">
+        <span class="k">{S.horizon.k}</span>
+        <div><p class="v">{S.horizon.v}</p><p class="d">{S.horizon.d}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 WHAT IT STANDS FOR -->
+  <section id="stands" class="chap white">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('stands')}</span><i></i><span>{V.eyebrow}</span></div>
+      <h2 class="big">{V.head}</h2>
+      <p class="lead">{V.lead}</p>
+      <ul class="vgrid">
+        {V.values.map((v, i) => (
+          <li class="val"><span class="n">{String(i + 1).padStart(2, '0')}</span><h3>{v.k}</h3><p>{v.v}</p></li>
+        ))}
+      </ul>
+      <h3 class="sub">{V.pillarsHead}</h3>
+      <div class="pill-row">
+        {V.pillars.map((p) => (<div class="pillar"><h4>{p.k}</h4><p>{p.v}</p></div>))}
+      </div>
+      <h3 class="sub">{V.filterHead}</h3>
+      <ol class="filter">{V.filter.map((f) => (<li>{f}</li>))}</ol>
+    </div>
+  </section>
+
+  <!-- 03 PERSONALITY AND VOICE -->
+  <section id="voice" class="chap">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('voice')}</span><i></i><span>{P.eyebrow}</span></div>
+      <h2 class="big">{P.head}</h2>
+      <div class="two">
+        <div>
+          <p class="lead">{P.lead}</p>
+          <div class="arch">{P.archetypes.map((a) => (<div><b>{a.k}</b>{a.v}</div>))}</div>
+          <p class="small" style="margin-top:12px">{P.archetypeNote}</p>
+          <p class="princ">{P.principle}</p>
+          <p class="small">{P.principleNote}</p>
+        </div>
+        <ul class="vlist">{P.voice.map((v) => (<li><b>{v.k}</b><span>{v.v}</span></li>))}</ul>
+      </div>
+      <div class="words">
+        <div><h4>Words we use</h4><ul class="chips">{P.use.map((w) => (<li>{w}</li>))}</ul></div>
+        <div class="no"><h4>Words we avoid</h4><ul class="chips">{P.avoid.map((w) => (<li>{w}</li>))}</ul></div>
+      </div>
+      <div class="rew" role="list" aria-label="Say this instead">
+        {P.rewrites.map((r) => (<div role="listitem"><span class="no">{r.no}</span><span class="ar" aria-hidden="true">to</span><span class="yes">{r.yes}</span></div>))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 WHO IT SERVES -->
+  <section id="serves" class="chap dark">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('serves')}</span><i></i><span>{A.eyebrow}</span></div>
+      <h2 class="big">{A.head}</h2>
+      <p class="lead">{A.lead}</p>
+      <Audiences client:visible items={A.items} sayLabel={A.sayLabel} sayNote={A.sayNote} />
+      <p class="hyp">{A.hypothesis}</p>
+    </div>
+  </section>
+
+  <!-- 05 THE VOICES AND ALEX -->
+  <section id="voices" class="chap white">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('voices')}</span><i></i><span>{VO.eyebrow}</span></div>
+      <h2 class="big" style="max-width:24ch">{VO.head}</h2>
+      <p class="lead">{VO.lead}</p>
+      <ol class="stack">
+        {VO.items.map((v) => (<li class="vo"><div><span class="r">{v.r}</span><h3>{v.k}</h3></div><p>{v.v}</p></li>))}
+      </ol>
+      <div class="alex">
+        <div>
+          <span class="tag">{VO.alex.k}</span>
+          <h3>{VO.alex.head}</h3>
+          <p>{VO.alex.d}</p>
+          <p class="line">{VO.alex.line}</p>
+          <p class="note">{VO.alex.note}</p>
+        </div>
+        <Conversation client:visible no={VO.alex.example.no} yes={VO.alex.example.yes} />
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 THE NAME -->
+  <section id="name" class="chap">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('name')}</span><i></i><span>{N.eyebrow}</span></div>
+      <h2 class="big" style="max-width:20ch">{N.head}</h2>
+      <p class="lead">{N.lead}</p>
+
+      <div class="nm-brief">
+        <div><h3 class="sub" style="margin-top:44px">{N.brief.head}</h3><ul class="chk" style="margin-top:20px">{N.brief.items.map((b) => (<li>{b}</li>))}</ul></div>
+        <div>
+          <h3 class="sub" style="margin-top:44px">{N.routes.head}</h3>
+          <div class="routes" style="grid-template-columns:1fr;margin-top:20px">{N.routes.items.map((r) => (<div class="route"><h4>{r.k}</h4><p>{r.v}</p></div>))}</div>
+        </div>
+      </div>
+
+      <h3 class="sub">{N.method.head}</h3>
+      <ol class="method">{N.method.steps.map((s) => (<li><b>{s.k}</b><span>{s.v}</span></li>))}</ol>
+      <p class="small" style="margin-top:18px">{N.method.note}</p>
+
+      <div class="origin">
+        <Origin client:visible greek={N.origin.greek} word={N.origin.word} say={N.origin.say} mean={N.origin.mean} />
+        <div>
+          <span class="lab">{N.origin.head}</span>
+          <p style="font:400 22px/1.3 var(--fd);color:#fff;margin-bottom:22px">{N.origin.lead}</p>
+          <ul>{N.origin.points.map((p) => (<li>{p}</li>))}</ul>
+          <p class="why">{N.origin.why}</p>
+        </div>
+      </div>
+
+      <h3 class="sub" style="margin-top:84px">{N.directions.head}</h3>
+      <p class="small" style="margin-top:10px">{N.directions.lead}</p>
+      <div class="dirs">
+        {N.directions.items.map((d) => (
+          <div class="dir"><span class="prov">Provisional</span><h3>{d.k}</h3><span class="sy">{d.say}</span><p>{d.v}</p></div>
+        ))}
+      </div>
+      <p class="dnote">Both are still being explored, and neither has been checked for availability. Nothing here is a recommendation.</p>
+    </div>
+  </section>
+
+  <!-- 07 WHAT COMES NEXT -->
+  <section id="next" class="chap dark">
+    <div class="wrap">
+      <div class="eyebrow"><span class="num">{nn('next')}</span><i></i><span>{X.eyebrow}</span></div>
+      <h2 class="big">{X.head}</h2>
+      <p class="lead">{X.lead}</p>
+      <Versions client:visible items={X.versions} />
+      <p class="close">Dietitians in the loop. <em>Always.</em></p>
+      <div class="foot-note"><span>{M.preparedBy}</span><span>{M.versionLabel} &middot; {M.date}</span></div>
+    </div>
+  </section>
+</Base>

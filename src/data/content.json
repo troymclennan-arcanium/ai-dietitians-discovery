@@ -1,0 +1,467 @@
+{
+  "meta": {
+    "title": "AI Dietitians | Brand discovery",
+    "version": "V1",
+    "versionLabel": "Version 1",
+    "date": "24 December 2026",
+    "preparedBy": "Arcanium Business Solutions",
+    "status": "A first look inside the discovery phase. Nothing here is final and nothing needs a decision yet."
+  },
+  "journey": [
+    {
+      "k": "strategy",
+      "n": "01",
+      "t": "Strategic identity",
+      "s": "done",
+      "note": "Purpose, values, positioning and personality documented."
+    },
+    {
+      "k": "voice",
+      "n": "02",
+      "t": "Verbal identity and Alex",
+      "s": "done",
+      "note": "One brand voice, four voices in the system, and a character role for Alex."
+    },
+    {
+      "k": "naming",
+      "n": "03",
+      "t": "Naming",
+      "s": "now",
+      "note": "Criteria agreed. Exploration under way."
+    },
+    {
+      "k": "visual",
+      "n": "04",
+      "t": "Master logo, colour and type",
+      "s": "next",
+      "note": "Begins once naming is settled."
+    },
+    {
+      "k": "apply",
+      "n": "05",
+      "t": "Applications and mockups",
+      "s": "next",
+      "note": "The brand shown in use, in context."
+    },
+    {
+      "k": "review",
+      "n": "06",
+      "t": "Founder review",
+      "s": "next",
+      "note": "One complete proposal, presented together."
+    }
+  ],
+  "opening": {
+    "eyebrow": "Brand discovery",
+    "head": "Dietitians in the loop. Always.",
+    "lead": "This is the first look inside how we are building the AI Dietitians brand. It shows the thinking that comes before any logo: who the brand is, what it stands for, who it serves, and how it will find its name.",
+    "foot": "Black and white on purpose. There is no logo or colour yet, and we will not pretend otherwise. Each version of this site adds a layer."
+  },
+  "spine": {
+    "eyebrow": "Who the brand is",
+    "head": "A profession first. Technology second.",
+    "lead": "AI Dietitians exists to support a profession, not simply to introduce technology to it. Technology is a means of fulfilling the purpose. It is not the purpose itself.",
+    "layers": [
+      {
+        "k": "Purpose",
+        "q": "Why we exist",
+        "v": "To empower the professional, elevate the profession and benefit the community."
+      },
+      {
+        "k": "Mission",
+        "q": "What we do",
+        "v": "To connect, equip and empower dietitians through shared knowledge, professional resources and intelligent technology."
+      },
+      {
+        "k": "Vision",
+        "q": "The future we believe in",
+        "v": "A connected profession. A shared standard of excellence. Quality care for everyone."
+      },
+      {
+        "k": "Belief",
+        "q": "What we hold to",
+        "v": "Technology should elevate human expertise, never replace it."
+      },
+      {
+        "k": "Promise",
+        "q": "What we will never compromise",
+        "v": "Dietitians in the loop. Always."
+      }
+    ],
+    "position": {
+      "k": "Where we sit",
+      "v": "The professional ecosystem built around the dietitian.",
+      "d": "A human-led, technology-enabled professional ecosystem designed to support dietitians throughout their working lives through shared knowledge, resources, professional tools and intelligent technology.",
+      "caveat": "This is the position we are working towards over time. It is not a claim of market leadership or of capabilities that exist today."
+    },
+    "horizon": {
+      "k": "The long view",
+      "v": "Build for the future of the profession, not simply the technology of today.",
+      "d": "The identity has to serve the business over a 30 year horizon. The foundations stay stable: purpose, values, professional accountability and a commitment to human expertise. Products, channels and methods of innovation can change."
+    }
+  },
+  "stands": {
+    "eyebrow": "What it stands for",
+    "head": "Seven values that decide things.",
+    "lead": "These are decision-making principles, not decorative language. They apply to leadership, product, partnerships and every person the brand touches.",
+    "values": [
+      {
+        "k": "Empowerment",
+        "v": "Strengthen professional capability, confidence and independence."
+      },
+      {
+        "k": "Humanity",
+        "v": "Keep people, relationships and individual care at the centre."
+      },
+      {
+        "k": "Integrity",
+        "v": "Act with honesty, transparency and responsibility."
+      },
+      {
+        "k": "Unity",
+        "v": "Bring the profession closer together."
+      },
+      {
+        "k": "Excellence",
+        "v": "Support high professional standards and individualised care."
+      },
+      {
+        "k": "Equity",
+        "v": "Work towards access to quality care regardless of circumstance or geography."
+      },
+      {
+        "k": "Progress",
+        "v": "Embrace responsible innovation and never stop improving."
+      }
+    ],
+    "pillarsHead": "Four pillars hold the positioning up.",
+    "pillars": [
+      {
+        "k": "Professional empowerment",
+        "v": "Strengthen confidence and capability while preserving clinical independence."
+      },
+      {
+        "k": "Connected expertise",
+        "v": "Bring knowledge, resources, tools and practitioners together."
+      },
+      {
+        "k": "Human-centred innovation",
+        "v": "Apply technology in service of people and professional practice."
+      },
+      {
+        "k": "Collective advancement",
+        "v": "Contribute to the continuous improvement of dietetics and its service to the community."
+      }
+    ],
+    "filterHead": "A six question filter for every new idea.",
+    "filter": [
+      "Does it empower practitioners or strengthen professional capability?",
+      "Does it contribute to a better-connected, better-supported profession?",
+      "Does it preserve human judgement, accountability and individualised care?",
+      "Does it align with integrity, excellence, equity and responsible innovation?",
+      "Is there a credible reason to believe it can create meaningful value for the community?",
+      "Can the claim and the delivery be supported with evidence, governance and realistic resources?"
+    ]
+  },
+  "personality": {
+    "eyebrow": "Personality and voice",
+    "head": "A trusted colleague, standing beside you.",
+    "lead": "The brand behaves like a trusted professional colleague: knowledgeable, approachable, progressive, supportive and genuinely invested in the success of others. It stands beside the dietitian, never above them.",
+    "archetypes": [
+      {
+        "k": "Primary: Caregiver",
+        "v": "Compassion, support and commitment to people."
+      },
+      {
+        "k": "Supporting: Sage",
+        "v": "Knowledge, clarity, thoughtfulness and informed progress."
+      }
+    ],
+    "archetypeNote": "Together, compassion supported by intelligence.",
+    "principle": "Warmth leads. Professionalism and credibility reinforce it.",
+    "principleNote": "Precision, safety, truth and transparency are never traded away for warmth.",
+    "voice": [
+      {
+        "k": "Human",
+        "v": "Speak directly, naturally and respectfully. Put the professional and the person first."
+      },
+      {
+        "k": "Intelligent",
+        "v": "Explain complex ideas with clarity, without unnecessary jargon."
+      },
+      {
+        "k": "Supportive",
+        "v": "Recognise the realities of professional work, without patronising."
+      },
+      {
+        "k": "Confident",
+        "v": "Speak with conviction, and acknowledge limitations honestly."
+      },
+      {
+        "k": "Progressive",
+        "v": "Describe innovation as meaningful improvement, not novelty or hype."
+      }
+    ],
+    "use": [
+      "Support",
+      "Empower",
+      "Connect",
+      "Together",
+      "Care",
+      "Expertise",
+      "Confidence",
+      "Trust",
+      "Understanding",
+      "Knowledge",
+      "Community",
+      "Progress"
+    ],
+    "avoid": [
+      "Disrupt",
+      "Replace",
+      "Dominate",
+      "Leverage",
+      "Revolutionise",
+      "Clinical detachment",
+      "AI knows best",
+      "Autonomous care"
+    ],
+    "rewrites": [
+      {
+        "no": "Maximise practitioner productivity.",
+        "yes": "Make the everyday work of dietetics a little easier."
+      },
+      {
+        "no": "AI-driven clinical automation.",
+        "yes": "Intelligent tools that support your clinical expertise."
+      },
+      {
+        "no": "Revolutionising dietetics.",
+        "yes": "Advancing the profession, together."
+      },
+      {
+        "no": "AI-powered decision-making.",
+        "yes": "Supporting your clinical judgement."
+      }
+    ]
+  },
+  "audiences": {
+    "eyebrow": "Who it serves",
+    "head": "One brand. Six audiences. One voice that adapts.",
+    "lead": "Segments are based on professional circumstances and decision-making context, not on assumed demographics. Choose an audience to see what they need and how the brand speaks to them.",
+    "items": [
+      {
+        "k": "Independent practitioners",
+        "who": "Sole practitioners, private-practice dietitians and independent clinicians.",
+        "need": "Practical workflow support, less administrative pressure, flexibility, affordability, control and more capacity for meaningful patient interactions.",
+        "feel": "Empowerment: understood, capable, supported and in control.",
+        "tone": "Conversational, warm, energetic and approachable, with light humour where it fits.",
+        "say": "Your expertise, supported across the working day.",
+        "value": "Capability, confidence, flexibility and less fragmented work.",
+        "toneEg": "Less time juggling tools. More time doing what you love."
+      },
+      {
+        "k": "Boutique and growing practices",
+        "who": "Small to medium dietetics and multidisciplinary practices, owners and teams.",
+        "need": "Collaboration, shared resources, consistent workflows, streamlined adoption and room to grow.",
+        "feel": "Empowerment and confidence.",
+        "tone": "Warm and practical, with an eye on the team.",
+        "say": "Connect the people, knowledge and tools behind better-supported practice.",
+        "value": "Shared resources, coordinated clinical work and team development."
+      },
+      {
+        "k": "Corporate and institutional healthcare",
+        "who": "Hospitals, larger healthcare organisations, dietetics departments, and relevant aged care and disability providers.",
+        "need": "Clinical relevance, governance, integration, scalability, professional accountability, evidence and organisational value.",
+        "feel": "Confidence: making a responsible, commercially sensible decision.",
+        "tone": "Measured, precise, professional and evidence-conscious.",
+        "say": "A dietetics-focused clinical workspace designed to support practitioners and teams.",
+        "value": "Clinical relevance, professional control and responsible deployment.",
+        "toneEg": "A connected professional platform supporting consistent clinical workflows and practitioner independence."
+      },
+      {
+        "k": "Students and developing professionals",
+        "who": "Students, graduates and early-career practitioners.",
+        "need": "Learning, confidence, professional connections and support across a career.",
+        "feel": "Belonging and reassurance.",
+        "tone": "Encouraging and welcoming.",
+        "say": "Build your capability and grow with the profession.",
+        "value": "Learning, belonging, confidence and development."
+      },
+      {
+        "k": "Patients, families and community",
+        "who": "People receiving dietetic care, and the wider public.",
+        "need": "To understand the role and limits of technology, how it supports their dietitian, and that responsibility stays human-led.",
+        "feel": "Reassurance: care remains centred on the person.",
+        "tone": "Plain, inclusive, reassuring and transparent.",
+        "say": "Human expertise remains at the heart of your care.",
+        "value": "Reassurance that technology supports, rather than replaces, their dietitian.",
+        "toneEg": "Technology that supports your dietitian, with human expertise at the heart of your care."
+      },
+      {
+        "k": "Partners and investors",
+        "who": "Strategic partners and potential commercial or investment stakeholders.",
+        "need": "Clear differentiation, responsible innovation, credible growth potential and a long-term direction.",
+        "feel": "Confidence in the business and its future.",
+        "tone": "Credible, forward-looking and evidence-led.",
+        "say": "A platform for continuous professional advancement, not a single technology cycle.",
+        "value": "Credible differentiation, extensibility and long-term relevance."
+      }
+    ],
+    "hypothesis": "Our working hypothesis is that corporate audiences can feel comfortable with an approachable voice, while independent practitioners may not identify with a cold corporate one. That is a creative direction, not verified research, and we will test it.",
+    "sayLabel": "An illustrative message",
+    "sayNote": "Illustrative wording from the brand strategy. Not final copy."
+  },
+  "voices": {
+    "eyebrow": "The voices in the system",
+    "head": "The brand empowers. The platform informs. Alex collaborates. The dietitian decides.",
+    "lead": "One personality, four roles. The tone adapts to the moment, and the role of AI stays visible. It is never hidden.",
+    "items": [
+      {
+        "k": "The brand empowers.",
+        "r": "The trusted colleague",
+        "v": "Warmth, encouragement, professional connection and support."
+      },
+      {
+        "k": "The platform informs.",
+        "r": "The knowledgeable resource",
+        "v": "Precise about its tools, methods, references and workflows. It has no authority over the dietitian's clinical decisions."
+      },
+      {
+        "k": "Alex collaborates.",
+        "r": "The intelligent teammate",
+        "v": "Approachable, attentive and proactive. Designed to support the practitioner, never to overshadow them."
+      },
+      {
+        "k": "The dietitian decides.",
+        "r": "The qualified human professional",
+        "v": "Professional judgement, decisions and accountability stay with the clinician."
+      }
+    ],
+    "alex": {
+      "k": "Alex",
+      "head": "Quiet confidence with a spark of personality.",
+      "d": "Alex is the intelligent teammate inside the clinical workspace, and a possible recognisable character in the brand's marketing. Alex is one cohesive personality, calm in complex moments and encouraging when things go well.",
+      "line": "Intelligent without being intimidating. Professional without being cold. Personable without pretending to be human.",
+      "example": {
+        "no": "You've missed something in your assessment.",
+        "yes": "I noticed we haven't captured this information yet. Would it be helpful to review it together?"
+      },
+      "note": "A symbol, a name, an animal or a heart are all open. A gender-neutral, expressive abstract symbol is a first exploration only. Nothing is chosen."
+    }
+  },
+  "naming": {
+    "eyebrow": "The name",
+    "head": "A name that will still be right in thirty years.",
+    "lead": "AI Dietitians is the working label for now. The master name is still open, and we are exploring it carefully before anything is shown as a logo.",
+    "brief": {
+      "head": "What the name has to do",
+      "items": [
+        "Serve dietetics as its core professional category, across healthcare settings.",
+        "Reflect warmth, human connection, professionalism and credibility.",
+        "Support a long-term professional ecosystem, not only present-day software.",
+        "Treat AI as an important capability, but not a forced feature of the name.",
+        "Sit naturally alongside Alex, without clashing.",
+        "Be easy to say, spell, remember and tell apart from others.",
+        "Leave room for future services within dietetics."
+      ]
+    },
+    "routes": {
+      "head": "Three routes, all open",
+      "items": [
+        {
+          "k": "Meaningful words",
+          "v": "A real word that carries the right meaning."
+        },
+        {
+          "k": "Invented names",
+          "v": "A distinctive new word, built for this brand."
+        },
+        {
+          "k": "Human names",
+          "v": "A personal, character-led name, kept distinct from Alex."
+        }
+      ]
+    },
+    "method": {
+      "head": "How we get there",
+      "steps": [
+        {
+          "k": "Source",
+          "v": "Every candidate is built from the brand's own words and beliefs."
+        },
+        {
+          "k": "Filter",
+          "v": "It is checked against what the brand will never be."
+        },
+        {
+          "k": "Score",
+          "v": "It is judged on meaning, sound, warmth, longevity, distinctiveness and fit with Alex."
+        },
+        {
+          "k": "Check",
+          "v": "Availability and trade mark checks happen last, on a short list only."
+        }
+      ],
+      "note": "No name is described as available or cleared until it has been properly checked by a trade mark attorney."
+    },
+    "origin": {
+      "head": "A thread worth following",
+      "lead": "The words diet, dietitian and dietetic all come from one Greek word.",
+      "word": "diaita",
+      "greek": "δίαιτα",
+      "say": "dee-AY-ta",
+      "mean": "way of life, regimen, dwelling",
+      "points": [
+        "Its verb, diaitasthai, means to lead one's life.",
+        "The Greek idea of diet was whole: food, movement, sleep, routine and environment. A way of living, not a restriction.",
+        "The profession is old, serious and honourable. Its history is traced back to ancient Greece."
+      ],
+      "why": "It puts the dietitian at the centre, it is warm rather than clinical, and it gives the word diet back its original meaning."
+    },
+    "directions": {
+      "head": "Two directions we are exploring",
+      "lead": "Provisional and unscored. These are being explored, not recommended. Neither has been checked for availability.",
+      "items": [
+        {
+          "k": "DIAITA",
+          "say": "dee-AY-ta",
+          "v": "The Greek root itself. It puts the profession at the centre of the name."
+        },
+        {
+          "k": "DAITA",
+          "say": "day-ta, or dah-ta",
+          "v": "A shortened form that quietly carries Dietitians, AI, Trusted, Always. How it is said is still to be settled."
+        }
+      ]
+    }
+  },
+  "next": {
+    "eyebrow": "What comes next",
+    "head": "Each version adds a layer.",
+    "lead": "We build the whole proposition together, then present it as one. There is nothing for you to approve here.",
+    "versions": [
+      {
+        "k": "V1",
+        "t": "Now",
+        "v": "Strategy, voice, audiences and the start of naming. Black and white."
+      },
+      {
+        "k": "V2",
+        "t": "Next",
+        "v": "A name shortlist, explored in more depth, with the reasoning shown."
+      },
+      {
+        "k": "V3",
+        "t": "Then",
+        "v": "The master identity: logo and wordmark options, colour and type, with Alex alongside."
+      },
+      {
+        "k": "V4",
+        "t": "Then",
+        "v": "The brand in use: mockups across product, marketing and the character."
+      }
+    ],
+    "close": "Dietitians in the loop. Always."
+  }
+}
