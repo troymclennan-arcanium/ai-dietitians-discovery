@@ -27,7 +27,7 @@
       "n": "03",
       "t": "Naming",
       "s": "now",
-      "note": "Criteria agreed. Eight names under consideration."
+      "note": "Criteria agreed. Thirteen names under consideration, and eight sounds we listened to."
     },
     {
       "k": "visual",
@@ -421,70 +421,191 @@
     },
     "directions": {
       "head": "An open path of names",
-      "lead": "These are the names we are considering, shown together and not ranked. All are provisional, none has been checked for availability, and the list is open: more can join it.",
-      "rooted": {
-        "head": "Rooted in the Greek word",
+      "lead": "These are the names we are considering, grouped by where they sit today and not ranked. All are provisional, none has been checked for availability, and the list stays open: more can join it.",
+      "tiers": [
+        {
+          "id": "latest",
+          "label": "The latest names",
+          "note": "The most recent names to come out of the exploration.",
+          "big": true,
+          "items": [
+            {
+              "k": "HAILO",
+              "meaning": "Hailo takes H from “the”, A from “dietitians”, I from “in”, L from “always” and O from “loop”. It sounds like halo, a circle of care around the patient. AI sits quietly inside the name, while the final O echoes the loop that keeps the dietitian involved.",
+              "say": "Hay-lo",
+              "attr": "Continuity of care",
+              "expands": "Human-led Artificial Intelligence for Learning and Outcomes."
+            },
+            {
+              "k": "SIELA",
+              "meaning": "Siela takes one letter from each word of the promise, in order. The highlighted letters spell the name. Its soft sound lends warmth to a clinical setting, and its origin carries a commitment to keep the dietitian involved at every step.",
+              "say": "See-ell-ah",
+              "attr": "Personal connection",
+              "expands": "Shared Intelligence, Expert-Led Advice."
+            }
+          ]
+        },
+        {
+          "id": "consider",
+          "label": "Still in consideration",
+          "note": "Kept in play for their ideas. Ovelo for its loop concept, with Helio and Aime as alternatives.",
+          "big": false,
+          "items": [
+            {
+              "k": "OVELO",
+              "meaning": "Ovelo begins and ends with the same O sound, bringing the name full circle. The two O shapes could represent the dietitian and the patient, connected through each review as they adjust the care plan together.",
+              "say": "Oh-veh-loh",
+              "attr": "Continuity of care",
+              "expands": "One Vision. Expert-Led Outcomes."
+            },
+            {
+              "k": "HELIO",
+              "meaning": "Helio draws on the imagery of sunlight. Its scientific sound suits a platform that helps dietitians see patterns in patient information and decide what deserves closer attention. The final O doubles as a sun and a loop.",
+              "say": "Hee-lee-oh",
+              "attr": "Clinical clarity",
+              "expands": "Human Expertise, Learning, Insight and Oversight."
+            },
+            {
+              "k": "AIME",
+              "meaning": "Spoken as “aim”, the name recalls a goal a dietitian and patient set together. The first two letters identify the technology. The final two bring the focus back to the expertise of the person using it.",
+              "say": "Aim",
+              "attr": "Shared purpose",
+              "expands": "Artificial Intelligence Meets Expertise."
+            }
+          ]
+        },
+        {
+          "id": "rooted",
+          "label": "Rooted in the Greek word",
+          "note": "Drawn from diaita, the origin of the word dietitian.",
+          "kind": "rooted",
+          "items": [
+            {
+              "k": "DIAITA",
+              "say": "dee-AY-ta",
+              "v": "The Greek root itself. It puts the profession at the centre of the name."
+            },
+            {
+              "k": "DAITA",
+              "say": "day-ta, or dah-ta",
+              "v": "A shortened form that quietly carries Dietitians, AI, Trusted, Always. How it is said is still to be settled."
+            }
+          ]
+        },
+        {
+          "id": "original",
+          "label": "The original six",
+          "note": "Retained for comparison. Each reads as a phrase built from the brand's promise.",
+          "big": false,
+          "items": [
+            {
+              "k": "CLAIRE",
+              "meaning": "Inspired by clarity and a familiar human name, Claire represents approachable intelligence, clinical leadership, professional trust and confidence in care.",
+              "say": "Claire",
+              "attr": "Clinical trust",
+              "expands": "Clinician-Led Artificial Intelligence for Responsible, Evidence-informed care."
+            },
+            {
+              "k": "NAITURE",
+              "meaning": "A reinterpretation of nature, connecting nourishment, human wellbeing and technological innovation. It represents technology working in harmony with humanity.",
+              "say": "Nature",
+              "attr": "Natural human wellbeing",
+              "expands": "Nutrition and Artificial Intelligence, Together Under Real Expertise."
+            },
+            {
+              "k": "CAIRE",
+              "meaning": "A modern interpretation of the word care. It represents compassionate healthcare, collaboration and technology designed to support better human experiences.",
+              "say": "Care",
+              "attr": "Compassionate healthcare",
+              "expands": "Collaborative Artificial Intelligence for Responsible, Evidence-informed care."
+            },
+            {
+              "k": "DAILA",
+              "meaning": "A humanised name built directly from the brand's founding philosophy. Daila represents the enduring partnership between dietitians and artificial intelligence, with human expertise remaining central.",
+              "say": "Day-la",
+              "attr": "Dietitian-led philosophy",
+              "expands": "Dietitians and Artificial Intelligence in the Loop. Always."
+            },
+            {
+              "k": "CAILA",
+              "meaning": "A human-centred healthcare identity that represents collaboration between clinical professionals and intelligent technology, with the flexibility to expand into broader healthcare disciplines.",
+              "say": "Kay-la",
+              "attr": "Broader healthcare scalability",
+              "expands": "Clinicians and Artificial Intelligence in the Loop. Always."
+            },
+            {
+              "k": "AIDEN",
+              "meaning": "A familiar human name that also evokes assistance through the word aid. Aiden represents intelligent support, professional expertise and a trusted partner in nutrition care.",
+              "say": "Ay-den",
+              "attr": "Intelligent assistance",
+              "expands": "Artificial Intelligence and Dietitian Expertise in Nutrition."
+            }
+          ]
+        }
+      ],
+      "sounds": {
+        "head": "Sounds we listened to",
+        "lead": "Eight names kept as listening references. They are working notes for comparison, chosen for the soft vowels and easy rhythm we want to hear when a dietitian says the name aloud. They are not concepts in their own right.",
         "items": [
           {
-            "k": "DIAITA",
-            "say": "dee-AY-ta",
-            "v": "The Greek root itself. It puts the profession at the centre of the name."
+            "k": "ELIO",
+            "meaning": "The long opening E and rounded O give Elio an easy rhythm. It was one of the first sounds selected and led directly to Velio. Test whether it sounds like the platform or another assistant alongside Alex.",
+            "say": "Ee-lee-oh",
+            "attr": "Approachability",
+            "line": "A light, open sound for the start of a consultation."
           },
           {
-            "k": "DAITA",
-            "say": "day-ta, or dah-ta",
-            "v": "A shortened form that quietly carries Dietitians, AI, Trusted, Always. How it is said is still to be settled."
+            "k": "ORLA",
+            "meaning": "Orla opens with the circle at the heart of the promise. Its soft ending set a useful benchmark for warmth. It also sounds like a person’s name, which could make it harder to distinguish the product from Alex.",
+            "say": "Or-lah",
+            "attr": "Warmth",
+            "line": "A gentle way to say a name in a clinical setting."
+          },
+          {
+            "k": "EVORA",
+            "meaning": "Evora puts the emphasis on the middle syllable. It was chosen for the way it sounds aloud and inspired Velora. Its open vowels soften the more formal sound of the V and R.",
+            "say": "Eh-vor-ah",
+            "attr": "Quiet confidence",
+            "line": "A calm, measured rhythm for a professional platform."
+          },
+          {
+            "k": "VELIO",
+            "meaning": "Adding a V to Elio gives the name a distinct beginning while keeping its soft ending. The phrase “Velio for Dietitians” identifies the audience and leaves the shorter name for everyday use.",
+            "say": "Veh-lee-oh",
+            "attr": "Ease of use",
+            "line": "A familiar sound with a clearer product identity."
+          },
+          {
+            "k": "VELORA",
+            "meaning": "Velora combines the opening of Velio with the close of Evora. Try it in a team setting, “Our practice uses Velora.” The measured cadence gives it a professional sound while keeping the warmth of the original pair.",
+            "say": "Veh-lor-ah",
+            "attr": "Professional warmth",
+            "line": "A shared identity for individual dietitians and larger teams."
+          },
+          {
+            "k": "HALO",
+            "meaning": "The familiar spelling captures the sense of help and protection that prompted the HAILO concept. Compare both spellings aloud and ask what a listener would type. The two forms share a pronunciation and a single creative direction.",
+            "say": "Hay-lo",
+            "attr": "Reassurance",
+            "line": "A circle of care around the patient."
+          },
+          {
+            "k": "VEYA",
+            "meaning": "Veya keeps the gentle V of Velio and opens into a long vowel. It tests whether the brand can convey calm through sound alone, leaving the loop to the visual identity.",
+            "say": "Vay-ah",
+            "attr": "Calm",
+            "line": "A soft, two-syllable alternative to the circular names."
+          },
+          {
+            "k": "ORVIO",
+            "meaning": "Orvio opens and closes with O. Those two circles offer a way to show the connection between a dietitian and a patient. Compare it with Ovelo to hear how the central consonants change the rhythm.",
+            "say": "Or-vee-oh",
+            "attr": "Connection",
+            "line": "A rounded sound that returns to its starting point."
           }
         ]
       },
-      "concepts": {
-        "head": "Built from the promise",
-        "lead": "Each of these reads as a phrase built from the brand's promise, with AI picked out inside a familiar or intuitive name. They are working wordmark ideas and proposed meanings, not final logos.",
-        "items": [
-          {
-            "k": "CLAIRE",
-            "expands": "Clinician-Led Artificial Intelligence for Responsible, Evidence-informed care.",
-            "meaning": "Inspired by clarity and a familiar human name, Claire represents approachable intelligence, clinical leadership, professional trust and confidence in care.",
-            "say": "Claire",
-            "attr": "Clinical trust"
-          },
-          {
-            "k": "NAITURE",
-            "expands": "Nutrition and Artificial Intelligence, Together Under Real Expertise.",
-            "meaning": "A reinterpretation of nature, connecting nourishment, human wellbeing and technological innovation. It represents technology working in harmony with humanity.",
-            "say": "Nature",
-            "attr": "Natural human wellbeing"
-          },
-          {
-            "k": "CAIRE",
-            "expands": "Collaborative Artificial Intelligence for Responsible, Evidence-informed care.",
-            "meaning": "A modern interpretation of the word care. It represents compassionate healthcare, collaboration and technology designed to support better human experiences.",
-            "say": "Care",
-            "attr": "Compassionate healthcare"
-          },
-          {
-            "k": "DAILA",
-            "expands": "Dietitians and Artificial Intelligence in the Loop. Always.",
-            "meaning": "A humanised name built directly from the brand's founding philosophy. Daila represents the enduring partnership between dietitians and artificial intelligence, with human expertise remaining central.",
-            "say": "Day-la",
-            "attr": "Dietitian-led philosophy"
-          },
-          {
-            "k": "CAILA",
-            "expands": "Clinicians and Artificial Intelligence in the Loop. Always.",
-            "meaning": "A human-centred healthcare identity that represents collaboration between clinical professionals and intelligent technology, with the flexibility to expand into broader healthcare disciplines.",
-            "say": "Kay-la",
-            "attr": "Broader healthcare scalability"
-          },
-          {
-            "k": "AIDEN",
-            "expands": "Artificial Intelligence and Dietitian Expertise in Nutrition.",
-            "meaning": "A familiar human name that also evokes assistance through the word aid. Aiden represents intelligent support, professional expertise and a trusted partner in nutrition care.",
-            "say": "Ay-den",
-            "attr": "Intelligent assistance"
-          }
-        ]
-      }
+      "caveat": "Every name here is provisional. None has been checked for availability, and nothing on this page is a recommendation."
     }
   },
   "next": {
