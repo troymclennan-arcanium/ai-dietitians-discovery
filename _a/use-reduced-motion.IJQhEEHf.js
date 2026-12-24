@@ -1,1 +1,0 @@
-import{f as e,m as t,p as n}from"./proxy.CSbajUwa.js";import{r,t as i}from"./react.Dgiprwaq.js";var a=r(i(),1);function o(){!n.current&&e();let[r]=a.useState(t.current);return r}export{o as t};
